@@ -1,0 +1,2 @@
+obj\Debug\net8.0\Protos/Otp.cs \
+obj\Debug\net8.0\Protos/OtpGrpc.cs: Protos/otp.proto

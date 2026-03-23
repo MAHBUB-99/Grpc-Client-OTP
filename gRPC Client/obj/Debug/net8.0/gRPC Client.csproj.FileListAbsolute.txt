@@ -1,0 +1,39 @@
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\appsettings.Development.json
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\appsettings.json
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\gRPC Client.staticwebassets.endpoints.json
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\gRPC Client.exe
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\gRPC Client.deps.json
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\gRPC Client.runtimeconfig.json
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\gRPC Client.dll
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\gRPC Client.pdb
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\Google.Protobuf.dll
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\Grpc.Core.Api.dll
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\Grpc.Net.Client.dll
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\Grpc.Net.Common.dll
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\DOT_NET\Grpc_Client\gRPC Client\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\gRPC Client.csproj.AssemblyReference.cache
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\gRPC Client.GeneratedMSBuildEditorConfig.editorconfig
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\gRPC Client.AssemblyInfoInputs.cache
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\gRPC Client.AssemblyInfo.cs
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\gRPC Client.csproj.CoreCompileInputs.cache
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\gRPC Client.MvcApplicationPartsAssemblyInfo.cs
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\gRPC Client.MvcApplicationPartsAssemblyInfo.cache
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\scopedcss\bundle\gRPC Client.styles.css
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\staticwebassets.build.json
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\staticwebassets.development.json
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\gRPC Cli.6B859967.Up2Date
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\gRPC Client.dll
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\refint\gRPC Client.dll
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\gRPC Client.pdb
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\gRPC Client.genruntimeconfig.cache
+F:\DOT_NET\Grpc_Client\gRPC Client\obj\Debug\net8.0\ref\gRPC Client.dll

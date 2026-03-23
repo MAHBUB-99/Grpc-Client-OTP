@@ -1,0 +1,28 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "OtpGrpcService";
+
+package otp;
+
+service OtpService
+{
+  rpc GenerateOtp (GenerateOtpRequest) returns (Response);
+  rpc VerifyOtp (VerifyOtpRequest) returns (Response);
+}
+
+message GenerateOtpRequest
+{
+    string phoneNumber = 1;
+}
+
+message Response
+{
+    bool success = 1;
+    string message = 2;
+}
+
+message VerifyOtpRequest
+{
+    string phoneNumber = 1;
+    string otp = 2;
+}

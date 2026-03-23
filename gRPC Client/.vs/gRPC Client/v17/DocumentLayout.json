@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\DOT_NET\\Grpc_Client\\gRPC Client\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B94F3453-1A01-4092-82FB-B45CCF7CF318}|gRPC Client.csproj|f:\\dot_net\\grpc_client\\grpc client\\controllers\\otpcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94F3453-1A01-4092-82FB-B45CCF7CF318}|gRPC Client.csproj|solutionrelative:controllers\\otpcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94F3453-1A01-4092-82FB-B45CCF7CF318}|gRPC Client.csproj|f:\\dot_net\\grpc_client\\grpc client\\services\\otpgrpcclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94F3453-1A01-4092-82FB-B45CCF7CF318}|gRPC Client.csproj|solutionrelative:services\\otpgrpcclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94F3453-1A01-4092-82FB-B45CCF7CF318}|gRPC Client.csproj|f:\\dot_net\\grpc_client\\grpc client\\models\\verifyrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94F3453-1A01-4092-82FB-B45CCF7CF318}|gRPC Client.csproj|solutionrelative:models\\verifyrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94F3453-1A01-4092-82FB-B45CCF7CF318}|gRPC Client.csproj|f:\\dot_net\\grpc_client\\grpc client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B94F3453-1A01-4092-82FB-B45CCF7CF318}|gRPC Client.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94F3453-1A01-4092-82FB-B45CCF7CF318}|gRPC Client.csproj|f:\\dot_net\\grpc_client\\grpc client\\grpc client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B94F3453-1A01-4092-82FB-B45CCF7CF318}|gRPC Client.csproj|solutionrelative:grpc client.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B94F3453-1A01-4092-82FB-B45CCF7CF318}|gRPC Client.csproj|f:\\dot_net\\grpc_client\\grpc client\\protos\\otp.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{B94F3453-1A01-4092-82FB-B45CCF7CF318}|gRPC Client.csproj|solutionrelative:protos\\otp.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VerifyRequest.cs",
+              "DocumentMoniker": "F:\\DOT_NET\\Grpc_Client\\gRPC Client\\Models\\VerifyRequest.cs",
+              "RelativeDocumentMoniker": "Models\\VerifyRequest.cs",
+              "ToolTip": "F:\\DOT_NET\\Grpc_Client\\gRPC Client\\Models\\VerifyRequest.cs",
+              "RelativeToolTip": "Models\\VerifyRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T02:52:22.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\DOT_NET\\Grpc_Client\\gRPC Client\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "F:\\DOT_NET\\Grpc_Client\\gRPC Client\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T02:47:26.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OtpController.cs",
+              "DocumentMoniker": "F:\\DOT_NET\\Grpc_Client\\gRPC Client\\Controllers\\OtpController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OtpController.cs",
+              "ToolTip": "F:\\DOT_NET\\Grpc_Client\\gRPC Client\\Controllers\\OtpController.cs",
+              "RelativeToolTip": "Controllers\\OtpController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T02:40:38.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OtpGrpcClientService.cs",
+              "DocumentMoniker": "F:\\DOT_NET\\Grpc_Client\\gRPC Client\\Services\\OtpGrpcClientService.cs",
+              "RelativeDocumentMoniker": "Services\\OtpGrpcClientService.cs",
+              "ToolTip": "F:\\DOT_NET\\Grpc_Client\\gRPC Client\\Services\\OtpGrpcClientService.cs",
+              "RelativeToolTip": "Services\\OtpGrpcClientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T02:42:32.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "otp.proto",
+              "DocumentMoniker": "F:\\DOT_NET\\Grpc_Client\\gRPC Client\\Protos\\otp.proto",
+              "RelativeDocumentMoniker": "Protos\\otp.proto",
+              "ToolTip": "F:\\DOT_NET\\Grpc_Client\\gRPC Client\\Protos\\otp.proto",
+              "RelativeToolTip": "Protos\\otp.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2026-03-23T02:31:58.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "gRPC Client",
+              "DocumentMoniker": "F:\\DOT_NET\\Grpc_Client\\gRPC Client\\gRPC Client.csproj",
+              "RelativeDocumentMoniker": "gRPC Client.csproj",
+              "ToolTip": "F:\\DOT_NET\\Grpc_Client\\gRPC Client\\gRPC Client.csproj",
+              "RelativeToolTip": "gRPC Client.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-23T02:31:24.273Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
